@@ -1,0 +1,47 @@
+# Environment files and local configuration
+.env
+.env.*
+!.env.example
+
+# Keys, certificates, and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+credentials.json
+client_secret*.json
+service-account*.json
+secrets.*
+*.secret
+.secrets/
+
+# Operating system metadata
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+*~
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs, temporary files, and scratch directories
+*.log
+logs/
+tmp/
+temp/
+scratch/
+*.tmp
+*.bak
+
+# Runtime caches and dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.cache/
